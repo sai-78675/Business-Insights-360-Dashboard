@@ -48,6 +48,6 @@ Built with **Power BI, SQL, and DAX**, it highlights profitability, sales trends
 ---
 
 ## 🏆 Outcomes
-- Unified reporting across **sales, finance, and operations**.  
-- Reduced manual reporting effort by **30%** with SQL + Power BI automation.  
-- Provided leadership with **data-driven insights** to guide strategic decisions.  
+-Delivered scalable Power BI dashboards enabling comprehensive analysis of $3.7B+ in net sales, gross margin, and profit metrics across multiple regions and product lines.
+-Improved supply chain and inventory management through precise forecast accuracy (81%+) monitoring and risk profiling for out-of-stock and excess inventory scenarios.
+-Empowered executive decision-making with interactive reports consolidating critical insights on revenue trends, market share shifts, and profitability drivers.

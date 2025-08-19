@@ -1,4 +1,4 @@
-# Business Insights 360 (Power BI + SQL)
+# Business Insights 360 
 
 This project provides a **360° business performance view** for AtliQ Hardware, integrating sales, finance, and supply chain metrics into a single dashboard.  
 Built with **Power BI, SQL, and DAX**, it highlights profitability, sales trends, and market performance across 2019–2021.
@@ -42,7 +42,7 @@ Built with **Power BI, SQL, and DAX**, it highlights profitability, sales trends
 ---
 
 ## 🔗 Links
-- 📌 GitHub Repo: [Business Insights 360](https://github.com/your-username/Business-Insights-360)  
+- 📌 GitHub Repo: [Business Insights 360](https://github.com/sai-78675/Business-Insights-360-Dashboard/tree/main)  
 - 🔗 Live Dashboard: [View Here](https://app.powerbi.com/view?r=eyJrIjoiNTllNjI4YjQtMTkxYi00NDBkLTg2NWItNDUzMzVmNjM4NGQxIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)  
 
 ---
